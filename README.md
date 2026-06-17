@@ -19,7 +19,7 @@
 
 </div>
 
-<img src="https://raw.githubusercontent.com/MRThugh/MRThugh/main/separator.svg" />
+
 
 ### 👤 `whoami.py`
 ```python
@@ -40,7 +40,7 @@ return {
 }
 ```
 
-<img src="https://raw.githubusercontent.com/MRThugh/MRThugh/main/separator.svg" />
+
 
 ### 🩸 The Arsenal (Tech & Tools)
 
@@ -48,7 +48,7 @@ return {
   <img src="https://skillicons.dev/icons?i=python,bash,linux,git,github,vscode,sqlite,regex,sublime&theme=dark&perline=9" />
 </div>
 
-<img src="https://raw.githubusercontent.com/MRThugh/MRThugh/main/separator.svg" />
+
 
 ### ⚡ Latest Masterpieces (Python Ecosystem)
 
@@ -61,7 +61,7 @@ return {
 | **[CipherVault](https://github.com/MRThugh/CipherVault)** | High-grade encryption and secure file vaulting. | `Security` `Python` |
 | **[Formato](https://github.com/MRThugh/Formato-Image-Converter)** | All‑in‑one image tool for batch editing & PDF creation. | `Pillow` `GUI` |
 
-<img src="https://raw.githubusercontent.com/MRThugh/MRThugh/main/separator.svg" />
+
 
 ### 📊 Vital Signs
 
@@ -89,7 +89,7 @@ return {
   <img src="https://raw.githubusercontent.com/MRThugh/MRThugh/output/github-contribution-grid-snake.svg" width="100%" />
 </div>
 
-<img src="https://raw.githubusercontent.com/MRThugh/MRThugh/main/separator.svg" />
+
 
 <div align="center">
   <sub>Built with 🩸 and ☕ by a <b>Silent Architect</b>.</sub>
