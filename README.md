@@ -1,173 +1,211 @@
 <div align="center">
 
-  <!-- Header SVG -->
-  <img src="header.svg" width="100%" alt="Header" />
+<img src="header.svg" width="100%" alt="The Silent Architect" />
 
-  <br/>
+<br/>
 
-  <!-- Dynamic Typing Effect -->
-  <a href="https://git.io/typing-svg">
-    <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=700&size=28&pause=1000&color=B91C1C&center=true&vCenter=true&width=800&height=70&lines=Welcome+to+MRThugh's+Frontier;The+Silent+Architect+at+Work...;Python+%26+Bash+Automation;Building+Tools%2C+Writing+Tales...;Code+is+my+Weapon." alt="Typing SVG" />
-  </a>
+### THE SILENT ARCHITECT
 
-  <!-- Custom Badge SVG -->
-  <p align="center">
-    <img src="badge.svg" width="45%" alt="Badge" />
-  </p>
+**Building Systems. Engineering Reliability. Creating Infrastructure.**
 
-  <!-- High-Reliability Social Badges -->
-  <p align="center">
-    <a href="https://t.me/Thughmr"><img src="https://img.shields.io/badge/Telegram-@Thughmr-8B0000?style=for-the-badge&logo=telegram&logoColor=white" /></a>
-    <a href="https://instagram.com/kamrani.exe"><img src="https://img.shields.io/badge/Instagram-kamrani.exe-181717?style=for-the-badge&logo=instagram&logoColor=B91C1C" /></a>
-    <a href="https://github.com/MRThugh"><img src="https://img.shields.io/badge/GitHub-MRThugh-181717?style=for-the-badge&logo=github&logoColor=white" /></a>
-    <a href="https://mrthugh.github.io"><img src="https://img.shields.io/badge/Frontier-Portfolio-2C2C2C?style=for-the-badge&logo=firefox&logoColor=B91C1C" /></a>
-  </p>
+*Less noise. More engineering.*
 
-  <!-- Live Metrics Counter -->
-  <p align="center">
-    <img src="https://img.shields.io/github/followers/MRThugh?label=Followers&style=flat-square&color=B91C1C&logo=github" />
-    <img src="https://img.shields.io/github/stars/MRThugh?label=Total%20Stars&style=flat-square&color=B91C1C&logo=apachespark" />
-    <img src="https://komarev.com/ghpvc/?username=MRThugh&color=b91c1c&style=flat-square&label=PROFILE+VIEWS" />
-  </p>
+<br/>
 
-  <br>
+[![GitHub](https://img.shields.io/badge/GitHub-MRThugh-181717?style=for-the-badge&logo=github)](https://github.com/MRThugh)
+[![Portfolio](https://img.shields.io/badge/Portfolio-Visit-8B0000?style=for-the-badge&logo=firefox-browser&logoColor=white)](https://mrthugh.github.io)
+[![Telegram](https://img.shields.io/badge/Telegram-Connect-181717?style=for-the-badge&logo=telegram)](https://t.me/your_username)
 
-  <!-- Quote & Outlaw Vibe Banner -->
-  <blockquote align="center">
-    <i>“I don’t talk about building. I just bring the bricks.”</i>
-  </blockquote>
+<br/>
 
-  <!-- Audio Equalizer Bar -->
-  <img src="https://raw.githubusercontent.com/andrem22/andrem22/main/assets/bar.gif" width="100%" height="8px" style="border-radius: 4px;" />
-  <br><br>
-
-  <img src="https://media.tenor.com/2roX3uxz_68AAAAd/arthur-morgan-rdr2.gif" alt="Outlaw Vibe" width="100%" style="border-radius: 12px; border: 1.5px solid #B91C1C; box-shadow: 0 0 25px rgba(185, 28, 28, 0.5);"/>
-
-</div>
-
-<br>
-
-<!-- Animated SVG Terminal Call -->
-<div align="center">
-  <img src="terminal.svg" width="100%" alt="Linux Terminal" />
-</div>
-
-<br>
-
-<!-- System Diagnostics Matrix -->
-<div align="center">
-  <p>
-    <img src="https://img.shields.io/badge/OS-Ubuntu_Linux_|_Win11-181717?style=for-the-badge&logo=ubuntu&logoColor=E95420" />
-    <img src="https://img.shields.io/badge/Language-Python_3.12+-181717?style=for-the-badge&logo=python&logoColor=3776AB" />
-    <img src="https://img.shields.io/badge/Shell-GNU_Bash-181717?style=for-the-badge&logo=gnubash&logoColor=4EAA25" />
-    <img src="https://img.shields.io/badge/Security-Hardened_Vaults-8B0000?style=for-the-badge&logo=shieldsdotio&logoColor=white" />
-  </p>
-</div>
-
-<br>
-
----
-
-### 🩸 The Arsenal (Pure Python & Bash)
-
-<div align="center">
-
-  <table width="100%">
-    <tr>
-      <td align="center" width="33%">
-        <b>⚡ Core Languages</b><br><br>
-        <img src="https://skillicons.dev/icons?i=python,bash&theme=dark" />
-      </td>
-      <td align="center" width="33%">
-        <b>🐧 Environment & OS</b><br><br>
-        <img src="https://skillicons.dev/icons?i=ubuntu,windows,linux,git,github,regex&theme=dark" />
-      </td>
-      <td align="center" width="33%">
-        <b>🛠 Tools & Storage</b><br><br>
-        <img src="https://skillicons.dev/icons?i=vscode,sublime,sqlite,tailwind&theme=dark" />
-      </td>
-    </tr>
-  </table>
+![Profile Views](https://komarev.com/ghpvc/?username=MRThugh&style=flat-square&color=8B0000)
+![Followers](https://img.shields.io/github/followers/MRThugh?style=flat-square&color=8B0000)
+![Stars](https://img.shields.io/github/stars/MRThugh?style=flat-square&color=8B0000)
 
 </div>
 
 ---
 
-### ⚡ The Vault (Masterpiece Repositories)
+## 01 / ABOUT
 
-| 🎯 Repository | 📜 Description | 🛡️ Status | 💻 Quick Clone / Tech |
-| :--- | :--- | :---: | :--- |
-| **[DarkLine](https://github.com/MRThugh/DarkLine-Messenger)** | Secure LAN chat with RSA + Fernet encryption & SQLite storage. | `HARDENED` | `git clone .../DarkLine-Messenger` |
-| **[Utility ToolBox](https://github.com/MRThugh/DeskUtility)** | Professional 1100+ line Windows & Linux utility suite. | `ACTIVE` | `Python` `Bash` |
-| **[ParsiKit](https://github.com/MRThugh/ParsiKit)** | Persian text standardization & speed optimization toolkit. | `STABLE` | `Python` `Regex` |
-| **[SmartRetry](https://github.com/MRThugh/SmartRetry)** | Metaprogramming library & advanced decorator toolset. | `CORE` | `Python Decorators` |
-| **[CipherVault](https://github.com/MRThugh/CipherVault)** | High-grade encryption and secure file vaulting system. | `SECURE` | `Python Cryptography` |
-| **[Formato](https://github.com/MRThugh/Formato-Image-Converter)** | All‑in‑one image tool for batch editing & PDF creation. | `STABLE` | `Python Pillow` |
+I'm **Ali Kamrani**, an independent software developer interested in building reliable, maintainable, and thoughtfully designed software.
+
+My work revolves around Python, software architecture, automation, and open-source development. I enjoy turning complicated problems into structured systems — from developer tools and desktop applications to infrastructure for Persian-language software.
+
+I care about the engineering behind a project just as much as its final result: architecture, testing, documentation, usability, and long-term maintainability.
+
+```text
+FOCUS       Python · Software Architecture · Open Source
+INTERESTS   AI Applications · Automation · Developer Tools
+PHILOSOPHY  Build deliberately. Improve continuously.
+```
 
 ---
 
-### 📊 Vital Telemetry & Live Stats
+## 02 / TECHNICAL STACK
 
 <div align="center">
 
-  <!-- Cyber/Outlaw Dynamic Quote Card -->
-  <img src="https://github-readme-quotes.vercel.app/api?theme=dark&bg_color=0D1117&quote_color=B91C1C&author_color=C9D1D9&border_color=B91C1C" width="100%" />
+**LANGUAGES**
 
-  <br><br>
+![Python](https://img.shields.io/badge/Python-181717?style=flat-square&logo=python&logoColor=3776AB)
+![Bash](https://img.shields.io/badge/Bash-181717?style=flat-square&logo=gnubash&logoColor=white)
+![SQL](https://img.shields.io/badge/SQL-181717?style=flat-square&logo=sqlite&logoColor=white)
 
-  <!-- 100% Reliable Red Contribution Heatmap -->
-  <p align="center">
-    <b>GitHub Contribution Heatmap</b><br><br>
-    <img src="https://ghchart.rshah.org/B91C1C/MRThugh" alt="MRThugh's Contribution Chart" width="100%" />
-  </p>
+<br/>
 
-  <br>
+**FRAMEWORKS & LIBRARIES**
 
-  <!-- NEW Official Streak Stats Endpoint (Demolab) -->
-  <img src="https://streak-stats.demolab.com?user=MRThugh&theme=dark&border=B91C1C&background=0D1117&ring=B91C1C&fire=B91C1C&currStreakNum=C9D1D9&sideNums=C9D1D9&currStreakLabel=B91C1C&sideLabels=B91C1C&dates=8B949E" width="100%" />
+![PySide6](https://img.shields.io/badge/PySide6-181717?style=flat-square&logo=qt&logoColor=41CD52)
+![Pydantic](https://img.shields.io/badge/Pydantic-181717?style=flat-square&logo=pydantic&logoColor=E92063)
+![SQLite](https://img.shields.io/badge/SQLite-181717?style=flat-square&logo=sqlite&logoColor=003B57)
+![Pillow](https://img.shields.io/badge/Pillow-181717?style=flat-square&logo=python&logoColor=white)
 
-  <br><br>
+<br/>
 
-  <!-- GitHub Stats & Top Languages Side-by-Side (Fast Mirrors) -->
-  <table border="0" width="100%">
-    <tr>
-      <td width="50%" align="center">
-        <img src="https://github-readme-stats-fast.vercel.app/api?username=MRThugh&show_icons=true&theme=dark&bg_color=0D1117&title_color=B91C1C&text_color=C9D1D9&icon_color=B91C1C&border_color=B91C1C&hide_border=false" width="100%" />
-      </td>
-      <td width="50%" align="center">
-        <img src="https://github-readme-stats-fast.vercel.app/api/top-langs/?username=MRThugh&layout=compact&theme=dark&bg_color=0D1117&title_color=B91C1C&text_color=C9D1D9&icon_color=B91C1C&border_color=B91C1C&hide_border=false" width="100%" />
-      </td>
-    </tr>
-  </table>
+**TOOLS & ENVIRONMENT**
 
-  <br>
-
-  <!-- Activity Graph -->
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=MRThugh&bg_color=0D1117&color=B91C1C&line=B91C1C&point=C9D1D9&area=true&hide_border=false&border_color=B91C1C" width="100%" />
-
-  <br><br>
-
-  <!-- Trophy Showcase -->
-  <img src="https://github-profile-trophy.vercel.app/?username=MRThugh&theme=gruvbox&no-frame=true&no-bg=true&margin-w=4&column=7" width="100%" />
+![Git](https://img.shields.io/badge/Git-181717?style=flat-square&logo=git&logoColor=F05032)
+![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github)
+![VS Code](https://img.shields.io/badge/VS_Code-181717?style=flat-square&logo=visualstudiocode&logoColor=007ACC)
+![Linux](https://img.shields.io/badge/Linux-181717?style=flat-square&logo=linux&logoColor=FCC624)
+![Windows](https://img.shields.io/badge/Windows-181717?style=flat-square&logo=windows&logoColor=0078D6)
 
 </div>
 
 ---
 
-<!-- Footer with Direct Contact CTA -->
+## 03 / SELECTED WORK
+
+Projects built around practical problems, independent ideas, and engineering challenges.
+
+### 01 — ParsiKit
+
+**Persian Data Infrastructure for Python**
+
+A Python library focused on Persian text processing and Iranian data handling. Designed to provide reusable utilities for developers building Persian-language applications.
+
+- Persian text normalization and digit conversion
+- Number and currency utilities
+- Iranian identification and banking data validation
+- Jalali calendar functionality
+- Framework integrations and developer-friendly APIs
+
+`Python` `Pydantic` `Regex` `Open Source`
+
+[Repository ↗](https://github.com/MRThugh/ParsiKit) · [Documentation ↗](https://mrthugh.github.io/parsikit-website/)
+
+---
+
+### 02 — Parto
+
+**AI-Assisted Image Editing Environment**
+
+A desktop image-editing application exploring the integration of natural-language interaction with traditional editing workflows.
+
+- Modular application architecture
+- PySide6-based desktop interface
+- Intent recognition and command planning
+- Extensible execution architecture
+- Automated testing and cross-platform workflows
+
+`Python` `PySide6` `AI Integration` `Desktop Application`
+
+[Repository ↗](https://github.com/MRThugh/Parto)
+
+---
+
+### 03 — Formato
+
+**Image Conversion & Document Processing**
+
+A desktop utility project focused on simplifying image conversion and document-related workflows.
+
+- Image format conversion
+- Batch processing
+- PDF-related utilities
+- Desktop-oriented workflow
+
+`Python` `Pillow` `Desktop Tools`
+
+[Repository ↗](https://github.com/MRThugh/Formato-Image-Converter)
+
+---
+
+## 04 / OTHER PROJECTS
+
+| Project | Description | Technologies |
+|:--|:--|:--|
+| [DarkLine](https://github.com/MRThugh/DarkLine-Messenger) | Encrypted LAN messaging application | Python · RSA · Fernet |
+| [DeskUtility](https://github.com/MRThugh/DeskUtility) | Desktop and system utilities | Python · Bash |
+| [SmartRetry](https://github.com/MRThugh/SmartRetry) | Retry mechanisms and reusable decorators | Python |
+| [CipherVault](https://github.com/MRThugh/CipherVault) | File encryption and vault utility | Python · Cryptography |
+
+---
+
+## 05 / ENGINEERING PRINCIPLES
+
+I try to keep a few principles at the center of every project:
+
+| Principle | What it means |
+|:--|:--|
+| **Reliability** | Software should behave predictably. |
+| **Modularity** | Components should have clear responsibilities. |
+| **Maintainability** | Code should remain understandable as projects grow. |
+| **Testing** | Important behavior should be verifiable. |
+| **Documentation** | Good software should be understandable by others. |
+| **Independence** | Prefer solutions that are transparent and maintainable. |
+
+---
+
+## 06 / GITHUB ACTIVITY
+
 <div align="center">
-  <p align="center">
-    <b>GET IN TOUCH WITH THE ARCHITECT</b><br><br>
-    <a href="https://t.me/Thughmr">
-      <img src="https://img.shields.io/badge/Direct_Message-Telegram_@Thughmr-8B0000?style=for-the-badge&logo=telegram&logoColor=white" />
-    </a>
-  </p>
-  
-  <br>
-  
-  <img src="https://forthebadge.com/images/badges/built-with-science.svg" height="28px"/>
-  <img src="https://forthebadge.com/images/badges/made-with-python.svg" height="28px"/>
-  
-  <br><br>
-  <sub>Architected with 🩸 and ☕ by <b>Ali Kamrani</b> | <i>The Silent Architect</i></sub>
+
+<img width="49%" src="https://github-readme-stats-fast.vercel.app/api?username=MRThugh&show_icons=true&hide_border=true&bg_color=0D1117&title_color=8B0000&icon_color=8B0000&text_color=C9D1D9" />
+<img width="49%" src="https://github-readme-stats-fast.vercel.app/api/top-langs/?username=MRThugh&layout=compact&hide_border=true&bg_color=0D1117&title_color=8B0000&text_color=C9D1D9" />
+
+<br/>
+
+<img width="70%" src="https://streak-stats.demolab.com?user=MRThugh&hide_border=true&background=0D1117&ring=8B0000&fire=8B0000&currStreakLabel=C9D1D9&sideLabels=C9D1D9&dates=777777" />
+
+<br/>
+
+<img width="95%" src="https://ghchart.rshah.org/8B0000/MRThugh" alt="GitHub contribution chart" />
+
 </div>
+
+---
+
+## 07 / BEYOND THE CODE
+
+Outside software development, I enjoy creative writing, fictional world-building, game development, and exploring the intersection of artificial intelligence and computer science.
+
+I'm always learning, experimenting, and looking for problems worth solving.
+
+---
+
+## 08 / GET IN TOUCH
+
+<div align="center">
+
+**Have an idea, a project, or an interesting engineering problem?**
+
+<br/>
+
+[![GitHub](https://img.shields.io/badge/GitHub-MRThugh-181717?style=for-the-badge&logo=github)](https://github.com/MRThugh)
+[![Telegram](https://img.shields.io/badge/Telegram-Message-181717?style=for-the-badge&logo=telegram)](https://t.me/your_username)
+[![Portfolio](https://img.shields.io/badge/Website-Explore-8B0000?style=for-the-badge&logo=firefox-browser&logoColor=white)](https://mrthugh.github.io)
+
+<br/><br/>
+
+<img src="terminal.svg" width="100%" alt="Terminal" />
+
+<br/>
+
+**THE SILENT ARCHITECT**
+
+*Building quietly. Engineering deliberately.*
+
+</div>
+```
